@@ -1,0 +1,150 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Globe Quest tours | Premium Travel Experiences</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="brand-icon">✈️</span>
+                <span class="brand-name">Globe Quest Travels</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#tours">Tours</a></li>
+                <li><a href="#booking">Book Now</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Discover Your Next Adventure</h1>
+            <p class="hero-subtitle">Explore breathtaking destinations with curated travel experiences</p>
+            <button class="btn btn-primary" onclick="scrollToBooking()">Start Your Journey →</button>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations" class="destinations">
+        <div class="container">
+            <h2 class="section-title">Popular Destinations</h2>
+            <p class="section-subtitle">Handpicked locations for unforgettable memories</p>
+            <div class="destination-grid" id="destinationGrid">
+                <!-- Will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Tours Section -->
+    <section id="tours" class="tours">
+        <div class="container">
+            <h2 class="section-title">Featured Tour Packages</h2>
+            <p class="section-subtitle">Curated experiences at unbeatable prices</p>
+            <div class="tours-grid" id="toursGrid">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section with Calculator -->
+    <section id="booking" class="booking">
+        <div class="container">
+            <h2 class="section-title">Plan Your Trip</h2>
+            <p class="section-subtitle">Get an instant price quote</p>
+            <div class="booking-container">
+                <div class="booking-form">
+                    <form id="bookingForm">
+                        <div class="form-group">
+                            <label for="destination">Select Destination</label>
+                            <select id="destination" required>
+                                <option value="">Choose a destination</option>
+                                <option value="paris">Paris, France - $899</option>
+                                <option value="bali">Bali, Indonesia - $649</option>
+                                <option value="swiss">Swiss Alps - $1199</option>
+                                <option value="maldives">Maldives - $1499</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="travelers">Number of Travelers</label>
+                            <input type="number" id="travelers" min="1" max="20" value="2" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="duration">Duration (days)</label>
+                            <input type="number" id="duration" min="3" max="21" value="7" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="hotel">Hotel Class</label>
+                            <select id="hotel">
+                                <option value="1">Budget (3★)</option>
+                                <option value="1.5" selected>Standard (4★)</option>
+                                <option value="2">Luxury (5★)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-secondary">Calculate Price →</button>
+                    </form>
+                </div>
+                <div class="price-display" id="priceDisplay">
+                    <h3>Your Quote</h3>
+                    <div class="price-breakdown" id="priceBreakdown">
+                        <p>Select options to see price</p>
+                    </div>
+                    <div class="total-price" id="totalPrice">$0</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span>📞</span>
+                        <p>+254 743 209 191</p>
+                    </div>
+                    <div class="contact-item">
+                        <span>✉️</span>
+                        <p>peterwambua@gmail.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <span>📍</span>
+                        <p>Biashara street,Yt building,room 102</p>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea rows="4" placeholder="Tell us about your dream trip"></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 globe quest travels. All rights reserved. | Crafted for adventure seekers</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
